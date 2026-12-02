@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopBasic Storefront</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. Header -->
+    <header class="site-header">
+      <div class="logo">ShopBasic</div>
+      <a href="#cart" class="cart-btn" aria-label="Shopping Cart">
+        🛒 Cart (0)
+      </a>
+    </header>
+
+    <!-- 2. Navigation Bar -->
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. Hero Section -->
+    <section id="home" class="hero">
+      <h1>Everyday Essentials</h1>
+      <p>Minimalist gear built to last. Free shipping on orders over ₱2,500.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <!-- 4. Product Categories -->
+    <section id="categories" class="container">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <h3>Electronics</h3>
+          <p>Audio, chargers & smart gear</p>
+        </a>
+        <a href="#products" class="category-card">
+          <h3>Fashion</h3>
+          <p>Everyday apparel & bags</p>
+        </a>
+        <a href="#products" class="category-card">
+          <h3>Home Appliances</h3>
+          <p>Kitchen & living essentials</p>
+        </a>
+        <a href="#products" class="category-card">
+          <h3>Accessories</h3>
+          <p>Drinkware, wallets & add-ons</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. Featured Products (6 Product Cards) -->
+    <main id="products" class="container">
+      <h2>Featured Products</h2>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="Canvas Backpack.jpg" alt="Canvas Backpack" />
+          <h3>Canvas Backpack</h3>
+          <p class="price">₱1,450.00</p>
+          <p class="desc">
+            Water-resistant daily commuter bag with laptop sleeve.
+          </p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <img src="Insulated Tumbler.webp" alt="Insulated Tumbler" />
+          <h3>Insulated Tumbler</h3>
+          <p class="price">₱650.00</p>
+          <p class="desc">
+            Keeps drinks cold for 24 hours or hot for 12 hours.
+          </p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <img src="Wireless Earbuds.webp" alt="Wireless Earbuds" />
+          <h3>Wireless Earbuds</h3>
+          <p class="price">₱2,200.00</p>
+          <p class="desc">Noise-isolating audio with 30-hour battery case.</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <img src="Cotton Tee.jpg" alt="Heavyweight Cotton Tee" />
+          <h3>Heavyweight Cotton Tee</h3>
+          <p class="price">₱550.00</p>
+          <p class="desc">100% organic cotton in a relaxed, breathable fit.</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <img src="Desk Lamp.webp" alt="Minimalist LED Desk Lamp" />
+          <h3>Minimalist LED Desk Lamp</h3>
+          <p class="price">₱1,100.00</p>
+          <p class="desc">
+            Adjustable brightness levels with built-in USB charging port.
+          </p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <img src="Leather Wallet.jpg" alt="Slim Bifold Wallet" />
+          <h3>Slim Bifold Wallet</h3>
+          <p class="price">₱790.00</p>
+          <p class="desc">
+            RFID-blocking vegan leather wallet with quick-access card slot.
+          </p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- 6. Promotional Section -->
+    <section class="promo-banner">
+      <div class="promo-content">
+        <span class="promo-tag">Limited Time Offer</span>
+        <h2>Weekend Bundle Deal: Get 20% Off!</h2>
+        <p>
+          Buy any 2 items across Electronics or Accessories and use code
+          <strong>BASIC20</strong> at checkout.
+        </p>
+        <a href="#products" class="btn promo-btn">Claim Offer</a>
+      </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer id="contact">
+      <div class="footer-grid">
+        <div id="about" class="footer-info">
+          <h3>ShopBasic</h3>
+          <p>
+            Quality everyday essentials designed for simplicity and durability.
+            Based in Manila, shipping nationwide.
+          </p>
+          <p>Email: support@shopbasic.ph | Phone: (02) 8123-4567</p>
+        </div>
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <ul class="social-links">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X (Twitter)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ShopBasic. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
